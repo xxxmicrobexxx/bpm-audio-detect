@@ -1,6 +1,6 @@
 BPM & Tempo Dashboard from VJPanda.au
 
-Tap tempo, audio beat detection, visual feedback, OSC output
+Tap tempo, audio beat detection, visual feedback, OSC output - designed for Resolume
 
 Dependencies: pip install python-osc sounddevice numpy
 
